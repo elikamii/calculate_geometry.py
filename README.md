@@ -44,3 +44,13 @@ def calculate_area(radius):
 # area_result = calculate_area(radius_value)
 # print(f"The circumference for a radius of {radius_value} is: {circumference_result}")
 # print(f"The area for a radius of {radius_value} is: {area_result}")
+        
+    area = math.pi * (radius ** 2)
+    return area
+
+# Example usage for both functions
+# radius_value = 5
+# circumference_result = calculate_circumference(radius_value)
+# area_result = calculate_area(radius_value)
+# print(f"The circumference for a radius of {radius_value} is: {circumference_result}")
+# print(f"The area for a radius of {radius_value} is: {area_result}")
