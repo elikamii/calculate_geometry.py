@@ -3,7 +3,6 @@ from collections import deque
 # Initialize a new queue (deque object)
 task_queue = deque()
 
-task_queue.append("Task A: Process Image")
 task_queue.append("Task B: Send Email")
 task_queue.append("Task C: Database Backup")
 
